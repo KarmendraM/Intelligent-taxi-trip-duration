@@ -1,8 +1,35 @@
+# Python environments and caches
+.venv/
 venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
-artifacts/*.pkl
+
+# Generated logs and local configuration
 logs/
-data/raw/*.csv
+**/logs/
 .env
+
+# Raw source data is kept locally and distributed separately from Git
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Unit 4/5 artifacts: track small, reproducible evidence files.
+# The repaired HistGradientBoosting model is compact and is tracked as Unit 5 evidence.
+# If a future model exceeds GitHub limits, use Git LFS or keep it in the submission archive.
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/train.csv
+!artifacts/test.csv
+!artifacts/preprocessor.pkl
+!artifacts/model_comparison.csv
+!artifacts/metrics.json
+!artifacts/data_quality_report.json
+!artifacts/test_tail_diagnostics.json
+!artifacts/grid_search_results.csv
+!artifacts/model.pkl
+!artifacts/metrics_before_repair.json
+!artifacts/model_comparison_before_repair.csv
+
+# Keep the large original dataset local
+/data/raw/train.csv

@@ -1,0 +1,10 @@
+{
+    "purpose": "Supplementary diagnostic only; does not replace the primary full-test metrics.",
+    "six_hour_threshold_seconds": 21600,
+    "test_trips_over_six_hours": 19,
+    "test_trips_at_or_below_six_hours": 9981,
+    "squared_error_share_from_trips_over_six_hours": 0.993284905787678,
+    "rmse_for_test_trips_at_or_below_six_hours_seconds_diagnostic_only": 303.1895535922313,
+    "r2_for_test_trips_at_or_below_six_hours_diagnostic_only": 0.7916834921658531,
+    "squared_error_share_from_ten_largest_absolute_errors": 0.5338150089066233
+}

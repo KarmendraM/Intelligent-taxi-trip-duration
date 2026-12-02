@@ -1,16 +1,22 @@
 import logging
-import os
 from datetime import datetime
+from pathlib import Path
 
-LOG_FILE = f"{datetime.now().strftime('%m_%d_%Y_%H_%M_%S')}.log"
+from src.constants import LOGS_DIR
 
-logs_dir = os.path.join(os.getcwd(), "logs")
-os.makedirs(logs_dir, exist_ok=True)
+LOGS_DIR.mkdir(parents=True, exist_ok=True)
+LOG_FILE_PATH = LOGS_DIR / f"{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
 
-LOG_FILE_PATH = os.path.join(logs_dir, LOG_FILE)
-
+# A fresh timestamped file is created for every run.
+# The stream handler keeps progress visible in VS Code's terminal.
 logging.basicConfig(
-    filename=LOG_FILE_PATH,
-    format="[%(asctime)s] line %(lineno)d %(name)s - %(levelname)s - %(message)s",
     level=logging.INFO,
+    format="[%(asctime)s] line %(lineno)d %(name)s - %(levelname)s - %(message)s",
+    handlers=[
+        logging.FileHandler(LOG_FILE_PATH, encoding="utf-8"),
+        logging.StreamHandler(),
+    ],
+    force=True,
 )
+
+logger = logging.getLogger("taxi_project")

@@ -1,0 +1,27 @@
+{
+    "rows_in_source_file": 1458644,
+    "exact_duplicate_rows_removed": 0,
+    "duplicate_id_rows_removed": 0,
+    "unparseable_or_inconsistent_timestamp_rows": 0,
+    "invalid_duration_rows_outside_1_second_to_24_hours": 4,
+    "rows_with_any_coordinate_outside_broad_nyc_bounds": 38,
+    "overlap_between_invalid_duration_and_coordinate_rows": 0,
+    "unique_rows_removed_by_domain_rules": 42,
+    "rows_after_cleaning": 1458602,
+    "primary_duration_rule_seconds": {
+        "minimum": 1,
+        "maximum": 86400
+    },
+    "coordinate_bounds": {
+        "longitude": [
+            -75.0,
+            -72.0
+        ],
+        "latitude": [
+            40.0,
+            42.0
+        ]
+    },
+    "timestamp_rule": "pickup and drop-off must parse; drop-off must be later; elapsed seconds must match trip_duration within 1 second",
+    "passenger_counts_outside_1_to_6_set_missing_for_training_imputation": 65
+}
