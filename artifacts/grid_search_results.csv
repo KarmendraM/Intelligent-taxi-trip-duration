@@ -1,0 +1,5 @@
+params,cv_mae_seconds,cv_rmse_seconds,cv_r2,is_best_by_mae
+"{""regressor__l2_regularization"": 0.1, ""regressor__learning_rate"": 0.08, ""regressor__max_iter"": 100, ""regressor__max_leaf_nodes"": 31}",299.6554790585357,2975.4804193768045,0.035724778440223856,False
+"{""regressor__l2_regularization"": 0.1, ""regressor__learning_rate"": 0.08, ""regressor__max_iter"": 100, ""regressor__max_leaf_nodes"": 63}",296.59921386158214,2974.8467285498746,0.0361626456357866,False
+"{""regressor__l2_regularization"": 0.1, ""regressor__learning_rate"": 0.08, ""regressor__max_iter"": 150, ""regressor__max_leaf_nodes"": 31}",297.0506100362163,2974.945386199898,0.03608844809584264,False
+"{""regressor__l2_regularization"": 0.1, ""regressor__learning_rate"": 0.08, ""regressor__max_iter"": 150, ""regressor__max_leaf_nodes"": 63}",295.33669402266815,2974.4633472457413,0.03643625770140442,True

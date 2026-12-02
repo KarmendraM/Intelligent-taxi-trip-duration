@@ -1,0 +1,18 @@
+{
+    "best_candidate_before_tuning": "RandomForest",
+    "selected_model_after_tuning": "RandomForest",
+    "best_params": {
+        "regressor__max_depth": 16,
+        "regressor__n_estimators": 80
+    },
+    "best_cv_rmse_seconds_after_tuning": 2974.338437432273,
+    "test_mae_seconds": 357.1315314972396,
+    "test_rmse_seconds": 3695.8300836873586,
+    "test_r2": 0.021649480683944233,
+    "test_rmsle": 0.4245877430769001,
+    "cv_folds": 5,
+    "train_rows": 40000,
+    "test_rows": 10000,
+    "target_transform": "log1p during fitting; predictions returned to seconds",
+    "note": "Regression metrics; lower MAE/RMSE is better, higher R2 is better."
+}
